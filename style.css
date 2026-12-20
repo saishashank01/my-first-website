@@ -1,0 +1,282 @@
+
+/* General settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0f172a;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #111827;
+}
+
+nav h2 {
+    color: #38bdf8;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Home section */
+#home {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+#home h1 {
+    font-size: 42px;
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+#home h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+#home p {
+    color: #cbd5e1;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Button */
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 13px 28px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #38bdf8;
+    color: #0f172a;
+}
+
+/* Other sections */
+section:not(#home) {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+section h1 {
+    color: #38bdf8;
+    margin-bottom: 25px;
+}
+
+section p {
+    color: #cbd5e1;
+    line-height: 1.8;
+}
+
+/* Project cards */
+.project-card {
+    background-color: #1e293b;
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 500px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+}
+
+.project-card h2 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #111827;
+    color: #94a3b8;
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #home {
+        padding: 80px 15px;
+    }
+
+    #home h1 {
+        font-size: 30px;
+    }
+
+    #home h2 {
+        font-size: 20px;
+    }
+
+    #home p {
+        font-size: 16px;
+    }
+
+    section:not(#home) {
+        padding: 50px 20px;
+    }
+
+    .project-card {
+        width: 100%;
+    }
+}
+
+/* Skills design */
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.skills span {
+    background-color: #1e293b;
+    color: #38bdf8;
+    padding: 12px 22px;
+    border: 1px solid #38bdf8;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* Project gallery */
+
+.projects-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.project-card {
+    width: 280px;
+    background-color: #1e293b;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+}
+
+.project-card h2 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.project-card span {
+    display: inline-block;
+    color: #38bdf8;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.projects-container .project-card {
+    margin: 0;
+    width: 280px;
+    flex: 0 1 280px;
+}
+
+/* Contact form */
+
+#contact form {
+    max-width: 500px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+#contact input,
+#contact textarea {
+    width: 100%;
+    padding: 15px;
+    background-color: #1e293b;
+    color: white;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+    border-color: #38bdf8;
+}
+
+#contact textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+#contact button {
+    width: 100%;
+}
+
+/* Professional footer */
+
+footer {
+    background-color: #111827;
+    padding: 40px 20px;
+    text-align: center;
+    border-top: 1px solid #334155;
+}
+
+footer h2 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: #94a3b8;
+    margin: 10px;
+}
+
+footer .copyright {
+    margin-top: 25px;
+    font-size: 14px;
+}
+

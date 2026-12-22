@@ -58,3 +58,20 @@ plt.tight_layout()
 
 plt.savefig("revenue_by_product.png")
 plt.show()
+import matplotlib.pyplot as plt
+
+# Product-wise revenue chart
+product_revenue = df.groupby("Product")["Revenue"].sum()
+
+plt.figure(figsize=(10, 5))
+
+product_revenue.plot(kind="bar")
+
+plt.title("Revenue by Product")
+plt.xlabel("Product")
+plt.ylabel("Revenue (₹)")
+
+plt.xticks(rotation=45)
+plt.tight_layout()
+
+plt.show()

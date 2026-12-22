@@ -354,3 +354,15 @@ footer h2 {
 .featured-project ul {
     padding-left: 25px;
 }
+/* Retail Sales Project Chart */
+.project-chart {
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    display: block;
+    margin: 25px auto;
+    border-radius: 12px;
+    border: 1px solid #164e63;
+    background: white;
+    padding: 10px;
+}

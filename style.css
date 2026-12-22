@@ -289,3 +289,32 @@ footer h2 {
 #dashboard .project-card p {
     color: #94a3b8;
 }
+/* Business Insights */
+.insights-container {
+    background: #0f172a;
+    border: 1px solid #164e63;
+    border-radius: 12px;
+    padding: 25px;
+    margin-top: 25px;
+}
+
+.insights-container h2 {
+    color: #22d3ee;
+    margin-bottom: 20px;
+}
+
+.insight-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.insight-item span {
+    font-size: 22px;
+}
+
+.insight-item p {
+    color: #e2e8f0;
+    margin: 0;
+}

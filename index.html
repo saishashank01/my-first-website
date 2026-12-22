@@ -23,32 +23,29 @@
     </nav>
 
     <!-- Home -->
-    
-<section id="home">
+    <section id="home">
 
-    <div class="profile-avatar">SS</div>
+        <div class="profile-avatar">SS</div>
 
-    <h1>Hi, I'm Sai Shashank</h1>
+        <h1>Hi, I'm Sai Shashank</h1>
+        <h2>Aspiring Data Analyst</h2>
 
-    <h2>Aspiring Data Analyst</h2>
+        <p>Python | SQL | Excel | Data Visualization</p>
 
-    <p>Python | SQL | Excel | Data Visualization</p>
+        <p>
+            I enjoy exploring data, discovering patterns,
+            and turning information into meaningful insights.
+            My goal is to become a skilled Data Analyst.
+        </p>
 
-    <p>
-        I enjoy exploring data, discovering patterns,
-        and turning information into meaningful insights.
-        My goal is to become a skilled Data Analyst.
-    </p>
+        <button onclick="showMessage()">Explore More</button>
+        <a href="#projects" class="resume-btn">View My Projects</a>
 
-    <button onclick="showMessage()">Explore More</button>
-
-    <a href="#projects" class="resume-btn">View My Projects</a>
-
-</section>
-
+    </section>
 
     <!-- About -->
     <section id="about">
+
         <h1>About Me</h1>
 
         <p>
@@ -71,78 +68,87 @@
             <span>CSS</span>
             <span>JavaScript</span>
         </div>
+
     </section>
-    
-    
-<!-- Data Analyst Dashboard -->
-<section id="dashboard">
 
-    <h1>My Data Dashboard</h1>
+    <!-- Data Analyst Dashboard -->
+    <section id="dashboard">
 
-    <p>Sample business performance metrics for demonstration.</p>
+        <h1>My Data Dashboard</h1>
 
-    <div class="projects-container">
+        <p>Sample business performance metrics for demonstration.</p>
 
-    <div class="project-card">
-        <h2>₹1,50,000</h2>
-        <h3>Total Sales</h3>
-        <p>Overall business revenue</p>
-    </div>
+        <!-- KPI Cards -->
+        <div class="projects-container">
 
-    <div class="project-card">
-        <h2>250</h2>
-        <h3>Total Customers</h3>
-        <p>Customers served</p>
-    </div>
+            <div class="project-card">
+                <h2>₹1,50,000</h2>
+                <h3>Total Sales</h3>
+                <p>Overall business revenue</p>
+            </div>
 
-    <div class="project-card">
-        <h2>120</h2>
-        <h3>Total Orders</h3>
-        <p>Orders received</p>
-    </div>
+            <div class="project-card">
+                <h2>250</h2>
+                <h3>Total Customers</h3>
+                <p>Customers served</p>
+            </div>
 
-</div>
+            <div class="project-card">
+                <h2>120</h2>
+                <h3>Total Orders</h3>
+                <p>Orders received</p>
+            </div>
 
-<
-<div class="chart-container">
-    <div class="chart-header">
-        <h2>Monthly Sales Performance</h2>
+        </div>
 
-        <select id="salesFilter">
-            <option value="6">Last 6 Months</option>
-            <option value="3">Last 3 Months</option>
-            <option value="12">Last 12 Months</option>
-        </select>
-    </div>
+        <!-- Sales Chart -->
+        <div class="chart-container">
 
-    <canvas id="salesChart"></canvas>
-    <div class="insights-container">
-    <h2>💡 Business Insights</h2>
+            <div class="chart-header">
 
-    <div class="insight-item">
-        <span>📈</span>
-        <p>Sales performance is improving.</p>
-    </div>
+                <h2>Monthly Sales Performance</h2>
 
-    <div class="insight-item">
-        <span>👥</span>
-        <p>Customer growth is an important business metric.</p>
-    </div>
+                <select id="salesFilter">
+                    <option value="6">Last 6 Months</option>
+                    <option value="3">Last 3 Months</option>
+                    <option value="12">Last 12 Months</option>
+                </select>
 
-    <div class="insight-item">
-        <span>🛒</span>
-        <p>Track orders to understand business performance.</p>
-    </div>
-</div>
-</div
+            </div>
 
+            <canvas id="salesChart"></canvas>
 
+            <!-- Business Insights -->
+            <div class="insights-container">
 
-</section>
+                <h2>💡 Business Insights</h2>
+
+                <div class="insight-item">
+                    <span>📈</span>
+                    <p>Sales performance is improving.</p>
+                </div>
+
+                <div class="insight-item">
+                    <span>👥</span>
+                    <p>Customer growth is an important business metric.</p>
+                </div>
+
+                <div class="insight-item">
+                    <span>🛒</span>
+                    <p>Track orders to understand business performance.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
 
     <!-- Projects -->
     <section id="projects">
+
         <h1>My Projects</h1>
+
         <p>Here are some projects I am learning and building.</p>
 
         <div class="projects-container">
@@ -166,31 +172,48 @@
             </div>
 
         </div>
+
     </section>
 
     <!-- Contact -->
     <section id="contact">
+
         <h1>Contact Me</h1>
+
         <p>Have a question? Send me a message!</p>
 
         <form id="contactForm">
+
             <input type="text" placeholder="Your Name" required>
+
             <input type="email" placeholder="Your Email" required>
+
             <textarea placeholder="Your Message" required></textarea>
+
             <button type="submit">Send Message</button>
+
         </form>
+
     </section>
 
     <!-- Footer -->
     <footer>
+
         <h2>Sai Shashank</h2>
+
         <p>Learning, Building and Growing.</p>
+
         <p>Built with HTML, CSS and JavaScript.</p>
+
         <p class="copyright">
             © 2026 Sai Shashank. All Rights Reserved.
         </p>
+
     </footer>
+
+    <!-- JavaScript Files -->
     <script src="chart.umd.min.js"></script>
-<script src="script.js"></script>
+    <script src="script.js"></script>
+
 </body>
 </html>

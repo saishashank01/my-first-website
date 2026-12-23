@@ -42,3 +42,5 @@ FROM sales_data
 GROUP BY Product
 ORDER BY Total_Quantity DESC
 LIMIT 1;
+SELECT SUM(Quantity * UnitPrice) AS Total_Revenue
+FROM sales_data;

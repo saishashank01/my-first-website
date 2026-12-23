@@ -58,20 +58,13 @@ plt.tight_layout()
 
 plt.savefig("revenue_by_product.png")
 plt.show()
-import matplotlib.pyplot as plt
+# Connect sales data to SQLite database
+import sqlite3
 
-# Product-wise revenue chart
-product_revenue = df.groupby("Product")["Revenue"].sum()
+conn = sqlite3.connect("sales.db")
 
-plt.figure(figsize=(10, 5))
+df.to_sql("sales_data", conn, if_exists="replace", index=False)
 
-product_revenue.plot(kind="bar")
+conn.close()
 
-plt.title("Revenue by Product")
-plt.xlabel("Product")
-plt.ylabel("Revenue (₹)")
-
-plt.xticks(rotation=45)
-plt.tight_layout()
-
-plt.show()
+print("Sales data successfully added to SQLite database!")

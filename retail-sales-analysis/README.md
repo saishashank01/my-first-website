@@ -46,3 +46,6 @@ by each product.
 Completed as a beginner data analysis learning project.
 
 **Note:** The dataset contains sample practice records, not actual business transactions.
+## Power BI Dashboard
+
+![Power BI Dashboard](powerbi_dashboard.png)

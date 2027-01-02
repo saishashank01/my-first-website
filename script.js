@@ -1,54 +1,66 @@
-```javascript
+
 // Welcome button
 function showMessage() {
-    alert("Welcome to Sai Shashank's Data Analyst Portfolio!");
+    alert("Welcome to DataLens!");
 }
 
-// Contact form
-const contactForm = document.getElementById("contactForm");
+// Run after the webpage loads
+document.addEventListener("DOMContentLoaded", function () {
 
-if (contactForm) {
-    contactForm.addEventListener("submit", function(event) {
-        event.preventDefault();
-        alert("Thank you! Your message has been received.");
-        contactForm.reset();
-    });
-}
+    // Contact form
+    const contactForm = document.getElementById("contactForm");
 
-// Monthly Sales Chart
-const chartCanvas = document.getElementById("salesChart");
-const salesFilter = document.getElementById("salesFilter");
+    if (contactForm) {
+        contactForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+            alert("Thank you! Your message has been received.");
+            contactForm.reset();
+        });
+    }
 
-const months = [
-    "January", "February", "March", "April",
-    "May", "June", "July", "August",
-    "September", "October", "November", "December"
-];
+    // Monthly Sales Chart
+    const chartCanvas = document.getElementById("salesChart");
+    const salesFilter = document.getElementById("salesFilter");
 
-const sales = [
-    12000, 19000, 15000, 25000,
-    22000, 30000, 28000, 35000,
-    32000, 40000, 38000, 45000
-];
+    const months = [
+        "January", "February", "March", "April",
+        "May", "June", "July", "August",
+        "September", "October", "November", "December"
+    ];
 
-let salesChart;
+    const sales = [
+        12000, 19000, 15000, 25000,
+        22000, 30000, 28000, 35000,
+        32000, 40000, 38000, 45000
+    ];
 
-if (chartCanvas && typeof Chart !== "undefined") {
-    salesChart = new Chart(chartCanvas, {
+    // Check whether Chart.js is loaded
+    if (!chartCanvas || typeof Chart === "undefined") {
+        console.error("Chart.js or salesChart canvas is missing.");
+        return;
+    }
+
+    // Create monthly sales chart
+    const salesChart = new Chart(chartCanvas, {
         type: "bar",
+
         data: {
-            labels: months.slice(0, 6),
+            labels: months.slice(-6),
+
             datasets: [{
                 label: "Monthly Sales (₹)",
-                data: sales.slice(0, 6),
+                data: sales.slice(-6),
                 backgroundColor: "#06b6d4",
                 borderColor: "#22d3ee",
                 borderWidth: 1,
                 borderRadius: 6
             }]
         },
+
         options: {
             responsive: true,
+            maintainAspectRatio: false,
+
             plugins: {
                 legend: {
                     labels: {
@@ -56,28 +68,48 @@ if (chartCanvas && typeof Chart !== "undefined") {
                     }
                 }
             },
+
             scales: {
                 x: {
-                    ticks: { color: "#e2e8f0" }
+                    ticks: {
+                        color: "#e2e8f0"
+                    },
+                    grid: {
+                        color: "rgba(255,255,255,0.08)"
+                    }
                 },
+
                 y: {
                     beginAtZero: true,
-                    ticks: { color: "#e2e8f0" }
+
+                    ticks: {
+                        color: "#e2e8f0",
+                        callback: function (value) {
+                            return "₹" + value.toLocaleString("en-IN");
+                        }
+                    },
+
+                    grid: {
+                        color: "rgba(255,255,255,0.08)"
+                    }
                 }
             }
         }
     });
-}
 
-// Filter chart
-if (salesFilter && salesChart) {
-    salesFilter.addEventListener("change", function() {
-        const count = Number(salesFilter.value);
+    // Update chart using the filter
+    if (salesFilter) {
 
-        salesChart.data.labels = months.slice(-count);
-        salesChart.data.datasets[0].data = sales.slice(-count);
+        salesFilter.addEventListener("change", function () {
 
-        salesChart.update();
-    });
-}
-```
+            const count = Number(salesFilter.value);
+
+            salesChart.data.labels = months.slice(-count);
+
+            salesChart.data.datasets[0].data = sales.slice(-count);
+
+            salesChart.update();
+        });
+    }
+
+});

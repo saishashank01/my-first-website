@@ -251,8 +251,9 @@ footer h2 {
     border: 1px solid #24364f;
     border-radius: 12px;
     max-width: 850px;
+    height: 450px;
+    position: relative;
 }
-
 .chart-container h2 {
     color: #22d3ee;
     margin-bottom: 20px;
